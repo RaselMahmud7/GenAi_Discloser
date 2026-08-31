@@ -1,0 +1,9 @@
+{
+  "file_name": "D06_2023_041.pdf",
+  "file_stem": "D06_2023_041",
+  "year": "2023",
+  "status": "error",
+  "cleaned_text": "",
+  "text_length": 0,
+  "error": "'PSLiteral' object has no attribute 'decode'"
+}

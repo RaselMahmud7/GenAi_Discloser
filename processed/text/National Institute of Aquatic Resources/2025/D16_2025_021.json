@@ -1,0 +1,16 @@
+{
+  "file_name": "D16_2025_021.pdf",
+  "file_stem": "D16_2025_021",
+  "department": "National Institute of Aquatic Resources",
+  "year": "2025",
+  "source_path": "E:\\DTU\\DataScapping Thesis\\thesis_project\\data\\raw\\pdfs\\National Institute of Aquatic Resources\\2025\\D16_2025_021.pdf",
+  "relative_path": "National Institute of Aquatic Resources\\2025\\D16_2025_021.pdf",
+  "extraction_method": "pdfminer",
+  "global_index": 582,
+  "page_count": 82,
+  "status": "empty_text",
+  "text": "",
+  "text_length": 0,
+  "error": null,
+  "needs_review": "yes"
+}
